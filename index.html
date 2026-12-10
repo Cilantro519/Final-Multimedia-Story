@@ -1,1 +1,425 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hands of Stone: Inside the UFC’s Knockout Economy</title>
 
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts: Oswald (Display/Headlines) & Inter (Body/UI) - Max 2 font families -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- External Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Reading Progress Bar -->
+  <div id="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Accessible Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top custom-nav" aria-label="Primary story navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#top">OCTAGON DATA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#storyNav" aria-controls="storyNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="storyNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#weight-descent">The Weight Drop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#past-present">Past & Present</a></li>
+          <li class="nav-item"><a class="nav-link" href="#global-power">Global Roots</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resurgence">2026 Resurgence</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Topper -->
+  <header id="top" class="hero-topper d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="container position-relative z-2">
+      <div class="row">
+        <div class="col-lg-9">
+          <span class="kicker">DATA & COMBAT SPORTS</span>
+          <h1 class="hero-headline">Hands of Stone: How Weight, Geography, and a 2026 Surge Redefined the UFC Knockout</h1>
+          <p class="hero-deck">From Derrick Lewis’s 24 heavyweight stoppages to Carlos Prates’s razor-sharp elbows, the numbers behind combat sports’ most violent art form reveal a clear gravity—and a sudden modern spike.</p>
+          <div class="byline-box">
+            <span>By Xavier J. Serrano</span>
+            <span class="divider">|</span>
+            <span>Multimedia Sports Feature</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Lead Intro Section -->
+    <section class="story-section container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <p class="lead-paragraph">Combat sports has birthed some of the heaviest hands of all time across every weight class. Across the 11 weight classes, there is a KO artist or someone with an absurdly high finish rate, and that is a tale as old as time. The common trend seen across these weight classes is the finish rates dropping the lower we go into each weight division.</p>
+
+          <p>Equipment and cage geometry also amplify that power. Unlike professional boxing, where athletes wear padded 8- to 10-ounce gloves designed to disperse blunt force, UFC fighters compete in 4-ounce open-finger gloves that protect the knuckles without dulling the impact on an opponent’s chin. Combined with the 30-foot Octagon, fighters have little room to retreat once pocket exchanges begin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCROLLYTELLING SECTION: Weight Class Descent -->
+    <section id="weight-descent" class="scrolly-wrapper">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 mb-4">
+            <h2 class="section-heading">The Gravity of Power: Finish Rates by Division</h2>
+            <p class="section-subhead">Scroll through each weight division to watch how non-submission finish rates tighten from Heavyweight down to Flyweight.</p>
+          </div>
+        </div>
+
+        <div class="row align-items-start">
+          <!-- Sticky Visual Dashboard -->
+          <div class="col-lg-5 sticky-col">
+            <div class="scrolly-card" aria-live="polite">
+              <div class="scrolly-card-header">
+                <span class="badge-division" id="scrolly-weight">265 LBS</span>
+                <span class="scrolly-label">NON-SUBMISSION FINISH RATE</span>
+              </div>
+              <h3 id="scrolly-title" class="scrolly-division-name">Heavyweight Division</h3>
+              <div class="scrolly-stat-display">
+                <span id="scrolly-rate">52.07%</span>
+              </div>
+
+              <!-- Visual Progress Meter -->
+              <div class="meter-track">
+                <div class="meter-fill" id="scrolly-bar" style="width: 52.07%;"></div>
+              </div>
+
+              <div class="scrolly-spotlight">
+                <span class="spotlight-tag">DIVISION BENCHMARK</span>
+                <p id="scrolly-fighter" class="mb-0"><strong>Key Finishers:</strong> Derrick Lewis (24 finishes), Sergei Pavlovich (16 finishes), Alex Pereira (11 finishes).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scrolling Narrative Steps -->
+          <div class="col-lg-7 scrolly-steps">
+
+            <article class="step-card active-step" data-division="Heavyweight Division" data-weight="265 LBS" data-rate="52.07%" data-width="52.07" data-fighter="Derrick Lewis (24 finishes), Sergei Pavlovich (16 finishes), Alex Pereira (11 finishes).">
+              <h4>Heavyweight Division: 52.07%</h4>
+              <p>The heavyweight division sits currently at <strong>52.07%</strong> (without submission wins), which is no surprise with the likes of Sergei Pavlovich, Alex Pereira and more. Pavlovich currently has 16 finishes, while Pereira stands at 11. The Knockout King Derrick Lewis sits at 24 finishes. These numbers alone topple lower weight divisions in comparison.</p>
+            </article>
+
+            <article class="step-card" data-division="Light Heavyweight Division" data-weight="205 LBS" data-rate="45.01%" data-width="45.01" data-fighter="Paulo Costa, Alex Pereira, Jamahal Hill, Khalil Rountree Jr.">
+              <h4>Light Heavyweight Division: 45.01%</h4>
+              <p>Currently sitting at <strong>45.01%</strong> of finish rates, this weight class is considered to be a little more technical than the heavyweight division, but does not skimp out on flashy finishes. The division is stacked with the likes of Paulo Costa making an impactful run after moving up from the middleweight division. After finishing the surging Azamat Murzakanov with a head kick, the Brazilian seems to have found his home in the 205-pound weight division.</p>
+            </article>
+
+            <article class="step-card" data-division="Middleweight Division" data-weight="185 LBS" data-rate="37.41%" data-width="37.41" data-fighter="Gregory Rodrigues, Jared Cannonier, Yoel Romero.">
+              <h4>Middleweight Division: 37.41%</h4>
+              <p>Moving down the Middleweight Division: Things take a noticeable dip with a <strong>37.41%</strong> finish rate. The weight classes from here are considered to have more technicality rather than just higher KO rates—more unanimous decisions, more submissions, and doctor stoppages even. Still, being on the heavier end of things, the middleweights have notable punching power. Gregory Rodrigues, Jared Cannonier, and Yoel Romero at a point in time all have destructive KO power.</p>
+            </article>
+
+            <article class="step-card" data-division="Welterweight Division" data-weight="170 LBS" data-rate="33.66%" data-width="33.66" data-fighter="Carlos Prates, Michael Morales, Ian Garry, Islam Makhachev.">
+              <h4>Welterweight Division: 33.66%</h4>
+              <p>Sitting at a finish rate of <strong>33.66%</strong>, not too much of a drop, welterweight has its fair share of finishes. This division is one of the most stacked in the UFC with a strong list of talent in Ian Garry, Carlos Prates, Michael Morales, and current champ and future Hall of Famer Islam Makhachev.</p>
+            </article>
+
+            <article class="step-card" data-division="Lightweight Division" data-weight="155 LBS" data-rate="30.09%" data-width="30.09" data-fighter="Justin Gaethje, Ilia Topuria, Charles Oliveira.">
+              <h4>Lightweight Division: 30.09%</h4>
+              <p>A division noted for its dangerous strikers, this weight class stands at <strong>30.09%</strong> for finishes. Currently housing some of the heaviest hands in the UFC in Justin Gaethje, Ilia Topuria, and Charles Oliveira, these three alone hold some of the highest finish rates of all time.</p>
+            </article>
+
+            <article class="step-card" data-division="Featherweight Division" data-weight="145 LBS" data-rate="29.63%" data-width="29.63" data-fighter="Josh Emmett, Jean Silva, Diego Lopes.">
+              <h4>Featherweight Division: 29.63%</h4>
+              <p>Another weight class that offers some heavy hands in Diego Lopes (who has moved up), Josh Emmett, Jean Silva and more. This division is currently sitting at a <strong>29.63%</strong> finish rate, which is the closest we’ve had in tightening a margin. This weight class is fast, with explosive strikers that are not afraid to demonstrate their talents. This weight class is a fan favorite and frequently talked about amongst enjoyers of the sport.</p>
+            </article>
+
+            <article class="step-card" data-division="Bantamweight Division" data-weight="135 LBS" data-rate="26.02%" data-width="26.02" data-fighter="Sean O’Malley, Marlon 'Chito' Vera, Song Yadong.">
+              <h4>Bantamweight Division: 26.02%</h4>
+              <p>Currently sitting at a <strong>26.02%</strong> finish rate, bantamweight is a much more technical division that sees bouts going the distance a majority of the time. Fighters such as Sean O’Malley, Chito Vera, and Song Yadong hold the most KO/TKO finishes in the division. Though the division doesn’t have too many heavy hands, Chito Vera is a notable favorite for stone-like strikes.</p>
+            </article>
+
+            <article class="step-card" data-division="Flyweight Division" data-weight="125 LBS" data-rate="23.48%" data-width="23.48" data-fighter="Joshua Van, Alexandre Pantoja, Cody Garbrandt, Kai Kara-France.">
+              <h4>Flyweight Division: 23.48%</h4>
+              <p>This weight class currently sits at <strong>23.48%</strong> as bouts go the distance a fair share, though a finish is not exclusive. Fighters such as current champion Joshua Van melt their opponents with devastating boxing. Former champion Alexandre Pantoja is no slouch either, having some of the quickest finishes in the division. Old vets still roam the division such as former champion Cody Garbrandt, former title challenger Kai Kara-France, and more.</p>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- DATAWRAPPER CHART 1: Weight Class Finish Rates -->
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-10">
+            <figure class="chart-container reveal-on-scroll">
+              <div class="chart-header">
+                <h5>Chart 1: KO/TKO Finish Share Drops Across Lighter UFC Weight Classes</h5>
+                <p class="chart-desc">Heavyweight leads all UFC divisions in knockout and TKO finishes (52.07%), while lighter weight classes see a smaller share of strike stoppages.</p>
+              </div>
+
+              <div class="my-3">
+                <iframe title="KO/TKO Finish Share Drops Across Lighter UFC Weight Classes" aria-label="Bar Chart" id="datawrapper-chart-hbPCy" src="https://datawrapper.dwcdn.net/hbPCy/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="352" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener("message",function(e){if(e.data["datawrapper-height"]!==void 0){var t=document.querySelectorAll("iframe");for(var n in e.data["datawrapper-height"])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data["datawrapper-height"][n]+"px";i.style.height=a}}})}e()})();</script>
+              </div>
+
+              <figcaption class="data-source">
+                <strong>Source:</strong> <a href="https://fightomic.com/ufc-finish-rates-by-weight-class/" target="_blank" rel="noopener noreferrer">Fightomic</a> (UFC finish rates by weight class).
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WOMEN'S MMA & PHOTO FEATURE 1 -->
+    <section class="story-section container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <p>Women’s Featherweight, Bantamweight, Flyweight, and Strawweight all see their own finishes, mostly by submission. Despite lower overall knockout volume, notable fighters such as Amanda Nunes, Valentina Shevchenko, Alexa Grasso, and Amanda Lemos have delivered insane KO finishes—proving that single-shot power transcends weight and gender across the Octagon.</p>
+
+          <!-- Pull Quote 1 -->
+          <blockquote class="pull-quote reveal-on-scroll">
+            <p>“The massive hands that Shane Carwin had did not fit normal-sized gloves, which meant he got gloves specifically made to accommodate his freakish hands.”</p>
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Photo Grid (Photos 1 & 2 of 4 required photos) -->
+      <div class="row g-4 my-4 reveal-on-scroll">
+        <div class="col-md-6">
+          <figure class="story-photo-card">
+            <img src="images/PEREIRA_ALEX_L.avif" alt="Official UFC portrait of fighter Alex Pereira wearing yellow UFC trunks" class="img-fluid">
+            <figcaption>Alex Pereira’s transition across weight classes highlights how heavy-handed strikers test their power at the top of the UFC. (Photo: Official UFC Athlete Portrait)</figcaption>
+          </figure>
+        </div>
+        <div class="col-md-6">
+          <figure class="story-photo-card">
+            <img src="images/images-1.jpeg" alt="Fighter in yellow UFC trunks throwing a strike inside the Octagon cage" class="img-fluid">
+            <figcaption>Close-quarters exchanges inside the Octagon create split-second openings for decisive knockouts. (Photo: UFC via Instagram)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SECTION: PAST VS. PRESENT KO ARTISTS -->
+    <section id="past-present" class="dark-band-section">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-4">
+          <div class="col-lg-8">
+            <span class="kicker">INTERACTIVE ROSTER</span>
+            <h2 class="section-heading text-white">Hands of Steel: Past vs. Present</h2>
+            <p class="text-light opacity-75">In terms of individuals, an argument can go on for days talking about the unique qualities of each fighter gifted with hands of steel. Filter below between modern finishers and past legends across the heavier divisions.</p>
+
+            <!-- Custom Filter Buttons -->
+            <div class="filter-btn-group mt-3" role="group" aria-label="Filter fighters by era">
+              <button type="button" class="btn-custom-filter active" data-filter="all">All Fighters (8)</button>
+              <button type="button" class="btn-custom-filter" data-filter="present">Present Stars</button>
+              <button type="button" class="btn-custom-filter" data-filter="past">Past Legends</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4" id="fighter-grid">
+          <!-- Heavyweight Present -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="present">
+            <div class="fighter-card">
+              <span class="era-badge present">PRESENT • 265 LBS</span>
+              <h4>Derrick Lewis</h4>
+              <div class="ko-stat">24 UFC KOs</div>
+              <p>The all-time leading heavyweight with 24 knockouts on his record. For over a decade, “The Black Beast” has been knocking men out left and right—leaving no denying the body, or “bodies,” of work he’s laid out.</p>
+            </div>
+          </div>
+
+          <!-- Heavyweight Past -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="past">
+            <div class="fighter-card">
+              <span class="era-badge past">PAST • 265 LBS</span>
+              <h4>Shane Carwin</h4>
+              <div class="ko-stat">80% KO Rate</div>
+              <p>A former interim champion whose massive hands required custom gloves. Carwin finished with a 12-2 record with 80% of his wins coming by way of knockout.</p>
+            </div>
+          </div>
+
+          <!-- Light Heavyweight Present -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="present">
+            <div class="fighter-card">
+              <span class="era-badge present">PRESENT • 205 LBS</span>
+              <h4>Alex Pereira</h4>
+              <div class="ko-stat">Multi-Division Champ</div>
+              <p>The stone-handed Brazilian kickboxer claimed belts across middleweight and light heavyweight with destructive power, testing whether his legendary left hook translates to heavyweight.</p>
+            </div>
+          </div>
+
+          <!-- Light Heavyweight Past -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="past">
+            <div class="fighter-card">
+              <span class="era-badge past">PAST • 205 LBS</span>
+              <h4>Anthony “Rumble” Johnson</h4>
+              <div class="ko-stat">4 Weight Classes</div>
+              <p>An impactful striker with blows rivaling tank blasts who famously caused champion Daniel Cormier to slide across the canvas following a hard strike. Peers universally stressed how scary his power was.</p>
+            </div>
+          </div>
+
+          <!-- Middleweight Present -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="present">
+            <div class="fighter-card">
+              <span class="era-badge present">PRESENT • 185 LBS</span>
+              <h4>Jared Cannonier</h4>
+              <div class="ko-stat">Alaskan Power</div>
+              <p>A force to be reckoned with who comes at opponents with sharp punches aimed to cave their faces in. Even late in his career, Cannonier still possesses the power that earned his notoriety.</p>
+            </div>
+          </div>
+
+          <!-- Middleweight Past -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="past">
+            <div class="fighter-card">
+              <span class="era-badge past">PAST • 185 LBS</span>
+              <h4>Dan Henderson</h4>
+              <div class="ko-stat">The “H-Bomb”</div>
+              <p>A legend and pioneer of the sport with hands of lead who held multiple titles in the U.S. and Japan—armed with his infamous signature punch, the “H-Bomb.”</p>
+            </div>
+          </div>
+
+          <!-- Welterweight Present -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="present">
+            <div class="fighter-card">
+              <span class="era-badge present">PRESENT • 170 LBS</span>
+              <h4>Carlos Prates</h4>
+              <div class="ko-stat">Fighting Nerds</div>
+              <p>Demolishes opponents with razor-sharp elbows, knees, and one-punch knockout power, charging toward a title shot if he can put away the surging Michael Morales.</p>
+            </div>
+          </div>
+
+          <!-- Welterweight Past -->
+          <div class="col-md-6 col-lg-3 fighter-item" data-era="past">
+            <div class="fighter-card">
+              <span class="era-badge past">PAST • 170 LBS</span>
+              <h4>Johny Hendricks</h4>
+              <div class="ko-stat">“Bigg Rigg”</div>
+              <p>In an era known for welterweight grappling, Hendricks stood out for damaging left-hand blows—taking legend Georges St-Pierre to the absolute brink in a razor-close title fight.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GLOBAL ROOTS & MAP SECTION -->
+    <section id="global-power" class="story-section container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <span class="kicker">GEOGRAPHY OF COMBAT</span>
+          <h2 class="section-heading">Where Knockout Artists Are Made</h2>
+          <p>The fighters we glossed over all come from unique backgrounds. Brazilian fighters are noted in MMA to be highly influential with Brazilian Jiu-Jitsu and striking alike. Legendary fighters and Hall of Famers are something Brazil knows very well as they’ve produced a great number of them: Anderson Silva, Charles Oliveira, Alex Pereira, and Royce Gracie, to name a few. Around <strong>407 fighters</strong> were born in Brazil, making the country one of the largest producers and consumers of mixed martial arts.</p>
+
+          <p>Russia is another country that heavily enjoys combat sports and has greatly influenced the sport with sambo and wrestling. Over <strong>80 Russian fighters</strong> have graced the Octagon and made a strong legacy for themselves: Khabib Nurmagomedov, Islam Makhachev, Petr Yan, Alexander Volkov, and more! Russia, just like Brazil, has revolutionized MMA with a strong mat style that is seemingly impossible to defeat.</p>
+
+          <p>Going to the United States, American fighters have made up a massive portion of the roster as athletes train across the country aiming to become global sensations. Fighters such as Jon Jones—widely considered the greatest fighter of all time—Daniel Cormier, Justin Gaethje, Dustin Poirier, and Roy “Big Country” Nelson are all products of America.</p>
+
+          <p>Canada is another strong contributor of fighters, with about <strong>98 athletes</strong> who have appeared in the UFC. Canada was put on the map thanks to MMA legends like Georges St-Pierre, who completely dominated the welterweight division during a historic title reign. Current Canadian fighters look to GSP as a source of inspiration as they work to build the next wave of stars.</p>
+
+          <p>Australia was once considered a wild card, yet it has made an undeniable case in recent years. Decades ago, Australia was far less prominent on the global MMA map, but fighters such as the great Alexander Volkanovski have forged a championship legacy that Australian fighters can rally behind as a new generation looks to bring more belts home.</p>
+        </div>
+      </div>
+
+      <!-- DATAWRAPPER MAP: Global Fighter Origins -->
+      <div class="row justify-content-center my-4">
+        <div class="col-lg-10">
+          <figure class="chart-container reveal-on-scroll">
+            <div class="chart-header">
+              <h5>Map: Where UFC Fighters Are Born Across The Globe</h5>
+              <p class="chart-desc">Mapping UFC fighter birthplaces highlights how roster talent clusters in hubs like the United States (1,776) and Brazil (407) alongside international pipelines.</p>
+            </div>
+
+            <div class="my-3">
+              <iframe title="Where UFC Fighters Are Born Across The Globe" aria-label="Choropleth map" id="datawrapper-chart-vfFMU" src="https://datawrapper.dwcdn.net/vfFMU/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="352" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener("message",function(e){if(e.data["datawrapper-height"]!==void 0){var t=document.querySelectorAll("iframe");for(var n in e.data["datawrapper-height"])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data["datawrapper-height"][n]+"px";i.style.height=a}}})}e()})();</script>
+            </div>
+
+            <figcaption class="data-source">
+              <strong>Source:</strong> <a href="https://ufc.wolfie.gg/explore" target="_blank" rel="noopener noreferrer">MMA Fighter Pokedex</a> (UFC fighter birthplace counts).
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Photo Grid (Photos 3 & 4 of 4 required photos) -->
+      <div class="row g-4 my-4 reveal-on-scroll">
+        <div class="col-md-6">
+          <figure class="story-photo-card">
+            <img src="images/images-2.jpeg" alt="Anthony Rumble Johnson inside the cage wearing red-accented MMA gloves" class="img-fluid">
+            <figcaption>Anthony “Rumble” Johnson’s heavy-handed power across weight divisions remains a benchmark in UFC striking history. (Photo: Anicia Garcia via Wikimedia Commons)</figcaption>
+          </figure>
+        </div>
+        <div class="col-md-6">
+          <figure class="story-photo-card">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1000&q=80" alt="Arena spotlights shining over a combat sports ring before a championship bout" class="img-fluid">
+            <figcaption>In 2026, overall UFC finish rates climbed to 57%, marking the highest five-year peak since 2022. (Photo: Unsplash / Victor Freitas)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2026 RESURGENCE & LINE/COLUMN CHART SECTION -->
+    <section id="resurgence" class="story-section container pb-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <span class="kicker">FIVE-YEAR TREND</span>
+          <h2 class="section-heading">The 2026 Finish Surge: A New Guard of Violence</h2>
+          <p>Over the past five years, a resurgence in finishes erupted around the Octagon as the overall finish rate climbed to <strong>57% in 2026</strong>. The wild stoppages look like something out of an action movie—with thrilling spinning kicks and flying knees that keep fans on their feet. Across that five-year stretch, finish rates stood high at <strong>53% in 2022</strong>, dipped to <strong>50% in 2023</strong> and a low of <strong>44% in 2024</strong>, before rebounding to <strong>50% in 2025</strong> and surging to <strong>57% in 2026</strong>.</p>
+
+          <!-- Pull Quote 2 -->
+          <blockquote class="pull-quote reveal-on-scroll">
+            <p>“It sounded like a coconut was being cracked open when Geoff Neal felt Carlos Prates’s spinning elbow—and yes, Neal was knocked out.”</p>
+          </blockquote>
+
+          <p>There is every reason to expect even more violence given the current roster. Carlos Prates stands as the hardest-hitting welterweight in the division with a consecutive streak of stoppage wins, highlighted by that thunderous spinning elbow against Geoff Neal. Meanwhile, veteran Marlon “Chito” Vera continues to show surprising longevity. Though Vera built a reputation as a slow starter—a style that occasionally hurt him on judges’ scorecards—his thudding hands and stone-like counters repeatedly wobble opponents onto the canvas.</p>
+
+          <p>Another honorable mention goes to Ilia Topuria, who single-handedly reshaped the MMA landscape after knocking out two featherweight legends before moving up a weight class to capture a second title while undefeated. Even after eventually losing his undefeated “O,” Topuria’s crisp boxing and fight-ending power signal just how dangerous the current era of MMA has become.</p>
+
+          <p>Even though the main focus here has been knockouts, including submission wins and doctor stoppages pushes those numbers even higher—showing that overall finishes, not just KOs, are surging across the promotion. A hungry new guard is stepping into the cage determined to make a name for themselves. With pipelines like <em>Dana White’s Contender Series</em> rewarding fighters who chase emphatic stoppages to earn a contract, athletes are taking bigger risks from the opening bell—turning every fight night into a race to create the next legendary Octagon moment.</p>
+        </div>
+      </div>
+
+      <!-- DATAWRAPPER CHART 2: 2022-2026 Finish Rate Trend -->
+      <div class="row justify-content-center mt-4">
+        <div class="col-lg-10">
+          <figure class="chart-container reveal-on-scroll">
+            <div class="chart-header">
+              <h5>Chart 2: Finish Rate Hits A 5-Year High Following 2024 Low Finish Rates</h5>
+              <p class="chart-desc">After dipping in 2024, the share of UFC bouts ending by stoppage rebounded in 2025 and reached a five-year high in 2026.</p>
+            </div>
+
+            <div class="my-3">
+              <iframe title="Finish Rate Hits A 5 Year High Following 2024 Low Finish Rates" aria-label="Column Chart" id="datawrapper-chart-xmKc1" src="https://datawrapper.dwcdn.net/xmKc1/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="476" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener("message",function(e){if(e.data["datawrapper-height"]!==void 0){var t=document.querySelectorAll("iframe");for(var n in e.data["datawrapper-height"])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data["datawrapper-height"][n]+"px";i.style.height=a}}})}e()})();</script>
+            </div>
+
+            <figcaption class="data-source">
+              <strong>Source:</strong> <a href="https://fightomic.com/ufc-finish-rates-by-weight-class/" target="_blank" rel="noopener noreferrer">Fightomic</a> (UFC annual stoppage rate trends, 2022–2026).
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="story-footer">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <p class="mb-1 fw-bold">OCTAGON DATA — Multimedia Sports Feature</p>
+          <p class="small mb-0 opacity-75">Built with semantic HTML5, CSS Custom Properties, Bootstrap 5 Grid, Datawrapper, and vanilla JavaScript.</p>
+        </div>
+        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+          <a href="#top" class="btn-back-top">Back to Top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Interactive & Scrollytelling JS -->
+  <script src="script.js"></script>
+</body>
+</html>
