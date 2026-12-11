@@ -1,3 +1,6 @@
+/* =========================================================
+   CSS CUSTOM PROPERTIES (Variables)
+   ========================================================= */
 :root {
   /* Colors */
   --color-bg-light: #F8F9FA;
@@ -43,6 +46,7 @@ body {
   font-size: 1.0625rem;
   line-height: 1.7;
   margin: 0;
+  overflow-x: hidden;
 }
 
 h1, h2, h3, h4, .navbar-brand, .hero-headline, .section-heading {
@@ -223,19 +227,24 @@ h4 {
   border-radius: var(--radius-sm);
   overflow: hidden;
   height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .story-photo-card img {
+  display: block;
   width: 100%;
-  height: 290px;
+  max-width: 100%;
+  height: 300px;
   object-fit: cover;
+  object-position: center 20%;
 }
 
 .figure-caption,
 .story-photo-card figcaption {
   font-size: 0.875rem;
-  margin-top: 0.5rem;
-  padding: 0.65rem 1rem 0.85rem;
+  margin-top: 0;
+  padding: 0.75rem 1rem 0.9rem;
   line-height: 1.45;
   color: var(--color-text-muted);
 }
@@ -437,14 +446,31 @@ h4 {
   background-color: var(--color-surface-dark);
   border: 1px solid var(--color-border-dark);
   border-radius: var(--radius-md);
-  padding: 1.5rem;
+  padding: 1.25rem;
   height: 100%;
+  overflow: hidden;
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .fighter-card:hover {
   transform: translateY(-4px);
   border-color: var(--color-accent-gold);
+}
+
+.fighter-card-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.9rem;
+  background-color: #252932;
+}
+
+.fighter-card-img-top {
+  object-position: center top;
 }
 
 .era-badge {
@@ -547,5 +573,8 @@ footer,
   }
   .scrolly-card {
     padding: 1.15rem;
+  }
+  .fighter-card-img {
+    height: 200px;
   }
 }
