@@ -1,8 +1,6 @@
-/* =========================================================
-   CSS CUSTOM PROPERTIES (Variables)
-   ========================================================= */
+
 :root {
-  /* Colors */
+ 
   --color-bg-light: #F8F9FA;
   --color-bg-white: #FFFFFF;
   --color-bg-dark: #111215;
@@ -16,25 +14,19 @@
   --color-border-light: #DEE2E6;
   --color-border-dark: #2E333D;
 
-  /* Typography (2 Font Families: Serif Body + Oswald Display) */
   --font-display: 'Oswald', sans-serif;
   --font-body: Georgia, 'Times New Roman', Times, serif;
 
-  /* Spacing Scale */
   --space-xs: 0.5rem;
   --space-sm: 1rem;
   --space-md: 2rem;
   --space-lg: 4rem;
   --space-xl: 5.5rem;
 
-  /* Layout */
   --radius-sm: 4px;
   --radius-md: 8px;
 }
 
-/* =========================================================
-   BASE & TYPE HIERARCHY
-   ========================================================= */
 html {
   scroll-behavior: smooth;
 }
@@ -91,9 +83,6 @@ h4 {
   margin-bottom: var(--space-xs);
 }
 
-/* =========================================================
-   READING PROGRESS BAR & NAVIGATION
-   ========================================================= */
 #scroll-progress-bar {
   position: fixed;
   top: 0;
@@ -141,9 +130,6 @@ h4 {
   filter: invert(1);
 }
 
-/* =========================================================
-   HERO TOPPER
-   ========================================================= */
 .hero-topper {
   position: relative;
   min-height: 78vh;
@@ -184,9 +170,6 @@ h4 {
   color: var(--color-text-muted);
 }
 
-/* =========================================================
-   EDITORIAL STORY SECTIONS & DROP CAP
-   ========================================================= */
 .story-section {
   padding-top: var(--space-lg);
   padding-bottom: var(--space-md);
@@ -202,8 +185,6 @@ h4 {
   padding-top: 0.25rem;
   color: var(--color-accent-red);
 }
-
-/* Pull Quotes */
 .pull-quote {
   margin: var(--space-md) 0;
   padding: var(--space-md);
@@ -220,20 +201,20 @@ h4 {
   margin: 0;
 }
 
-/* Photo Cards & Captions */
-.story-photo-card {
+
+story-photo-card {
   background-color: var(--color-bg-white);
   border: 1px solid var(--color-border-light);
   border-radius: var(--radius-sm);
   overflow: hidden;
-  height: 100%;
+  height: 100
   display: flex;
   flex-direction: column;
 }
 
 .story-photo-card img {
   display: block;
-  width: 100%;
+  width: 100
   max-width: 100%;
   height: 300px;
   object-fit: cover;
@@ -249,9 +230,6 @@ h4 {
   color: var(--color-text-muted);
 }
 
-/* =========================================================
-   SCROLLYTELLING SECTION (Sticky Meter + Steps)
-   ========================================================= */
 .scrolly-wrapper {
   background-color: var(--color-bg-white);
   border-top: 1px solid var(--color-border-light);
@@ -351,7 +329,6 @@ h4 {
   margin-bottom: 0.25rem;
 }
 
-/* Scrolling Narrative Cards */
 .step-card {
   background-color: var(--color-bg-light);
   border: 1px solid var(--color-border-light);
@@ -370,9 +347,6 @@ h4 {
   opacity: 1;
 }
 
-/* =========================================================
-   DATAWRAPPER CONTAINERS
-   ========================================================= */
 .chart-container {
   background-color: var(--color-bg-white);
   border: 1px solid var(--color-border-light);
@@ -401,9 +375,6 @@ h4 {
   margin-top: 0.75rem;
 }
 
-/* =========================================================
-   DARK BAND: INTERACTIVE PAST VS PRESENT ROSTER
-   ========================================================= */
 .dark-band-section {
   background-color: var(--color-bg-dark);
   color: var(--color-text-inverse);
@@ -510,9 +481,6 @@ h4 {
   margin-bottom: 0;
 }
 
-/* =========================================================
-   SCROLL REVEAL ANIMATIONS & FOOTER
-   ========================================================= */
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(22px);
@@ -553,9 +521,6 @@ footer,
   color: #FFFFFF;
 }
 
-/* =========================================================
-   RESPONSIVE BREAKPOINTS (Mobile <768px & Tablet 768-991px)
-   ========================================================= */
 @media (max-width: 991.98px) {
   .sticky-col {
     position: sticky;
