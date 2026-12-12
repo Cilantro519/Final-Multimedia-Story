@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Reading Progress Bar
+
   const progressBar = document.getElementById("scroll-progress-bar");
 
   const updateProgressBar = () => {
@@ -15,7 +15,6 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", updateProgressBar, { passive: true });
   updateProgressBar();
 
-  // 2. Scrollytelling Weight Division Tracker
   const stepCards = document.querySelectorAll(".step-card");
   const scrollyWeight = document.getElementById("scrolly-weight");
   const scrollyTitle = document.getElementById("scrolly-title");
@@ -58,7 +57,6 @@ document.addEventListener("DOMContentLoaded", () => {
     stepCards.forEach((card) => stepObserver.observe(card));
   }
 
-  // 3. Past vs. Present Fighter Roster Filter
   const filterButtons = document.querySelectorAll(".btn-custom-filter");
   const fighterItems = document.querySelectorAll(".fighter-item");
 
@@ -77,7 +75,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 4. Scroll Reveal Animations for Charts, Quotes, and Photo Grids
   const revealElements = document.querySelectorAll(".reveal-on-scroll");
 
   if (revealElements.length > 0 && "IntersectionObserver" in window) {
